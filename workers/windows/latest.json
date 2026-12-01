@@ -1,7 +1,7 @@
 {
-  "version": "win-982773c5fc86",
+  "version": "win-b6a623730c9a",
   "platform": "windows",
-  "manifest_url": "https://greylockchris.github.io/CI_CD_Demo_3/workers/windows/win-982773c5fc86/manifest.html",
-  "build_date": "2026-11-12T21:19:59Z",
-  "git_sha": "abd88c3a8707b27c48bf97c45897d2ae5607a86f"
+  "manifest_url": "https://greylockchris.github.io/CI_CD_Demo_3/workers/windows/win-b6a623730c9a/manifest.html",
+  "build_date": "2026-12-01T23:25:40Z",
+  "git_sha": "58b9faf79d31c9f7479792874a8a90eda7cadf9c"
 }
